@@ -1,6 +1,6 @@
 Cadastro de revendedores…
   colunas do cadastro: {'cnpj': 'CNPJ', 'razao': 'RAZAOSOCIAL', 'fantasia': None, 'bandeira': 'BANDEIRA', 'end': 'ENDERECO', 'num': None, 'bairro': 'BAIRRO', 'cep': 'CEP', 'mun': 'MUNICIPIO', 'uf': 'UF', 'comp': 'COMPLEMENTO'}
-  2096 postos em SC
+  2082 postos em SC
 Levantamento de preços…
   falhou (HTTP Error 404: Not Found); tentando de novo em 5s
   falhou (HTTP Error 404: Not Found); tentando de novo em 10s
