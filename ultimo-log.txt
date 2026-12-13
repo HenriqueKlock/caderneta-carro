@@ -1,6 +1,6 @@
 Cadastro de revendedores…
   colunas do cadastro: {'cnpj': 'CNPJ', 'razao': 'RAZAOSOCIAL', 'fantasia': None, 'bandeira': 'BANDEIRA', 'end': 'ENDERECO', 'num': None, 'bairro': 'BAIRRO', 'cep': 'CEP', 'mun': 'MUNICIPIO', 'uf': 'UF', 'comp': 'COMPLEMENTO'}
-  2086 postos em SC
+  2085 postos em SC
 Levantamento de preços…
   semanas: ['2026-10-04→2026-10-10', '2026-09-27→2026-10-03', '2026-09-20→2026-09-26', '2026-09-13→2026-09-19', '2026-09-06→2026-09-12', '2026-08-30→2026-09-05']
   2026-10-04: 647 preços em 174 postos
@@ -11,11 +11,11 @@ Levantamento de preços…
   2026-08-30: 646 preços em 172 postos
 Fiscalização…
   HEAD falhou: HTTP Error 403: Forbidden
-  baixado 15 MB em 19s
-  fiscalização: 247448 linhas lidas, 3177 da(s) UF(s) desde 2021-12-09, 1092 CNPJs
+  baixado 15 MB em 20s
+  fiscalização: 247448 linhas lidas, 3177 da(s) UF(s) desde 2021-12-14, 1092 CNPJs
   gravado estado/fisc-SC.json (198 KB)
 Coordenadas…
-  9 postos sem coordenada (limite desta rodada: 3000 consultas)
+  3 postos sem coordenada (limite desta rodada: 3000 consultas)
   gravado estado/geocache.json (258 KB)
   gravado estado/postos-SC.json (482 KB)
-Resumo: {"cadastro": 2094, "com_local": 1860, "sem_local": 234, "com_preco": 217}
+Resumo: {"cadastro": 2094, "com_local": 1861, "sem_local": 233, "com_preco": 217}
