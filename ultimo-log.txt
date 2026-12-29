@@ -11,8 +11,8 @@ Levantamento de preços…
   2026-08-30: 646 preços em 172 postos
 Fiscalização…
   HEAD falhou: HTTP Error 403: Forbidden
-  baixado 15 MB em 21s
-  fiscalização: 250911 linhas lidas, 3245 da(s) UF(s) desde 2021-12-27, 1095 CNPJs
+  baixado 15 MB em 24s
+  fiscalização: 250911 linhas lidas, 3240 da(s) UF(s) desde 2021-12-30, 1091 CNPJs
   gravado estado/fisc-SC.json (200 KB)
 Coordenadas…
   0 postos sem coordenada (limite desta rodada: 3000 consultas)
